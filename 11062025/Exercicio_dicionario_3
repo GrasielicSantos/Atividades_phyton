@@ -1,0 +1,19 @@
+#Criar um programa que peça o nome de 3 alunos e suas respectivas notas. Armazene essa informações
+#em um dicionario onde a chave é o nome do aluno e valor é a nota. No final, mostre todos os 
+#alunos com suas notas e a média da turma.
+alunos = {}
+
+for i in range(3):
+    
+        nome = input(f"Digite o nome da {i+1}ª aluno: ")
+        nota = float(input(f"Digite a nota do aluno '{nome}': "))
+        alunos [nome] = nota
+
+        print("notas dos alunos:")
+        soma_notas = 0
+        for nome, nota in alunos.items():
+              print(f"{nome}:{nota}")
+              soma_notas += nota
+media=soma_notas/3
+print(f"média da turma:{media}")
+    

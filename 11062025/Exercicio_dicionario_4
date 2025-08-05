@@ -1,0 +1,8 @@
+palavra = input("Digite uma palavra: ") #acrescentar palavras
+contagem = {}#para contar as letras
+for letra in palavra: # Loop para contar cada letra
+    if letra in contagem:
+        contagem[letra] += 1
+    else:
+        contagem[letra] = 1
+print(contagem)# printar o dicionario

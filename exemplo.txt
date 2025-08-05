@@ -1,0 +1,5 @@
+Hello, SESI!
+Segunda linha de texto.
+Linha adicionada ao final do arquivo.
+Linha adicionada ao final do arquivo.
+Linha adicionada ao final do arquivo.

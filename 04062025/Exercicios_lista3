@@ -1,0 +1,26 @@
+# Inicializa as listas
+numeros = []
+# Solicita números ao usuário até que ele digite zero
+while True:
+    num = int(input("Digite um número (0 para encerrar): "))
+    if num == 0:
+        break
+    numeros.append(num)
+# Cria a lista de números sem repetição
+sem_repeticao = []
+# Cria a lista de números que se repetem na primeira lista
+repetidos = []
+
+for i in numeros:
+    if numeros.count(i) > 1:#se o numero aparecer mais que uma vez ele contabilizará.+
+        repetidos.append(i)
+    else:
+        sem_repeticao.append(i)
+# Ordena as listas em ordem crescente (sem reverse)
+numeros.sort()
+sem_repeticao.sort()
+repetidos.sort()
+# Imprime as listas
+print("Lista de números digitados:", numeros)
+print("Números sem repetição:", sem_repeticao)
+print("Números que se repetem:", repetidos)

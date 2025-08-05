@@ -1,0 +1,91 @@
+import math
+
+# FUNÇÕES
+def soma(n1, n2):
+    return n1 + n2
+
+def subtracao(n1, n2):
+    return n1 - n2
+
+def multiplicacao(n1, n2):
+    return n1 * n2
+
+def divisao(n1, n2):
+    return n1 / n2
+
+def restoDaDivisao(n1, n2):
+    return n1 % n2
+
+def valorInteiroDaDivisao(n1, n2):
+    return n1 // n2
+
+def raizQuadrada(n1, n2):
+    return math.sqrt(n1 + n2)
+
+def exponencial(n1, n2):
+    return n1 ** n2
+
+# MENU BONITO
+def mostrar_menu():
+    print("="*40)
+    print("          CALCULADORA GRAZI")
+    print("="*40)
+    print("Digite 0 para sair")
+    print("1 - Soma (+)")
+    print("2 - Subtração (-)")
+    print("3 - Multiplicação (*)")
+    print("4 - Divisão (/)")
+    print("5 - Resto da Divisão (%)")
+    print("6 - Divisão Inteira (//)")
+    print("7 - Raiz Quadrada (√)")
+    print("8 - Exponencial (**)")
+    print("="*40)
+
+print("Bem-vindo à calculadora!")
+
+while True:
+    mostrar_menu()
+    op = input("Escolha a operação desejada: ").strip()
+    
+    if op == '0':
+        print("Encerrando a calculadora. Até logo!")
+        break
+       
+    # Entrada dos números
+    try:
+        num1 = float(input("Digite o primeiro número: "))
+        num2 = float(input("Digite o segundo número: "))
+    except ValueError:
+        print("Entrada inválida! Digite números válidos.\n")
+        continue
+
+    op = int(op)
+
+    # Realizando operação escolhida
+    if op == 1:
+        print(f"{num1} + {num2} = {soma(num1, num2)}")
+    elif op == 2:
+        print(f"{num1} - {num2} = {subtracao(num1, num2)}")
+    elif op == 3:
+        print(f"{num1} * {num2} = {multiplicacao(num1, num2)}")
+    elif op == 4:
+        if num2 == 0:
+            print("Erro: divisão por zero não é permitida!")
+        else:
+            print(f"{num1} / {num2} = {divisao(num1, num2)}")
+    elif op == 5:
+        if num2 == 0:
+            print("Erro: divisão por zero não é permitida!")
+        else:
+            print(f"{num1} % {num2} = {restoDaDivisao(num1, num2)}")
+    elif op == 6:
+        if num2 == 0:
+            print("Erro: divisão por zero não é permitida!")
+        else:
+            print(f"{num1} // {num2} = {valorInteiroDaDivisao(num1, num2)}")
+    elif op == 7:
+        print(f"√({num1} + {num2}) = {raizQuadrada(num1, num2)}")
+    elif op == 8:
+        print(f"{num1} ** {num2} = {exponencial(num1, num2)}")
+
+    print("\n")  # Espaço antes do próximo loop

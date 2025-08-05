@@ -1,0 +1,26 @@
+import random
+#lista de nomes
+nomes = []
+#coletas de nomes
+print ("Digite os nomes(digite '0' para encerrar):")
+while True: 
+    nome=input("nome:")
+    if nome.lower()=='0':
+        break
+    nomes.append(nome)
+#Lista do sorteados
+sorteados =[]
+#sorteios
+while nomes:
+    sorteado = random.choice(nomes)
+    sorteados.append(sorteado)
+    nomes.remove(sorteado)
+#imprimir os resultado
+print("\nOrdem de sorteio:")
+for i, nome in enumerate(sorteados, start=1):
+    print(f"{i}º - {nome}")
+# Lista alfabetica
+alfabetica = sorted (sorteados)
+print("\nLista de nomes em ordem alfabética:")
+for nome in alfabetica:
+    print(nome)

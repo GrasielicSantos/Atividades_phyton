@@ -1,0 +1,20 @@
+
+pessoas = {}  # Armazenar nome e idade das pessoas
+
+while True:
+    nome = input("Digite o nome da pessoa (ou 'fim' para encerrar): ")
+    if nome.lower() == 'fim':  # Corrigido para aceitar "fim", "FIM", etc.
+        break
+    nome = nome.title()  # Coloca a primeira letra maiúscula após verificar "fim"
+    idade = int(input(f"Digite a idade de {nome}: "))
+    pessoas[nome] = idade
+
+print("Pessoas com mais de 18 anos:")  # Exibe pessoas com mais de 18 anos
+encontrou = False
+for nome, idade in pessoas.items():
+    if idade > 18:
+        print(f"{nome} - {idade} anos")
+        encontrou = True
+
+if not encontrou:
+    print("Nenhuma pessoa com mais de 18 anos foi cadastrada.")

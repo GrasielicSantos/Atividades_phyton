@@ -1,0 +1,39 @@
+# Inicialização
+categorias = {
+    "Normal": {"cont": 0, "soma": 0},
+    "Febril": {"cont": 0, "soma": 0},
+    "Febre": {"cont": 0, "soma": 0},
+    "Febre Alta": {"cont": 0, "soma": 0}
+}
+
+total_temp = 0
+total_pessoas = int(input("Quantas pessoas serão analisadas? "))
+
+# Leitura das temperaturas
+for i in range(total_pessoas):
+    t = float(input(f"Temperatura da {i+1}ª pessoa: "))
+    total_temp += t
+
+    if t < 37.2:
+        cat = "Normal"
+    elif t <= 38.0:
+        cat = "Febril"
+    elif t <= 39.0:
+        cat = "Febre"
+    else:
+        cat = "Febre Alta"
+
+    categorias[cat]["cont"] += 1
+    categorias[cat]["soma"] += t
+    print(f"{cat}")
+
+# Resultados
+print("\n--- Resultados ---")
+for nome, dados in categorias.items():
+    cont = dados["cont"]
+    soma = dados["soma"]
+    media = soma / cont if cont > 0 else 0
+    print(f"{nome}: {cont} pessoa(s), média: {media:.2f}°C")
+
+media_geral = total_temp / total_pessoas if total_pessoas > 0 else 0
+print(f"Média geral: {media_geral:.2f}°C")

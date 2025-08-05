@@ -1,0 +1,23 @@
+lista = [4,5,3,5]
+print(f"lista Inicial:{lista}")
+lista.append(2)
+print(f"Adiciona numero 2 a lista{lista}")
+lista.insert(2,-3)
+print(f"Adiciona numero -3 da posição 2 da lista{lista}")
+lista.remove(4)
+print(lista)
+lista.sort()
+print(lista)
+lista.reverse()
+print(lista)
+qnt = lista.count(5)
+print(f"quantos tem: {qnt}")
+exc = lista.pop()
+print(lista)
+print(exc)
+del lista[2]
+print(lista)
+del lista[2:5]
+print (lista)
+lista.clear()
+print (lista)

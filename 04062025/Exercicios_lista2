@@ -1,0 +1,31 @@
+# Lista para armazenar os números digitados
+numeros = []
+
+# Solicita os números ao usuário até que ele digite zero
+while True:
+    num = int(input("Digite um número (0 para sair): "))
+    if num == 0:
+        break
+    numeros.append(num)
+
+# Verifica se a lista não está vazia
+if numeros:
+    # Soma de todos os números
+    soma = sum(numeros)
+
+    # Multiplicação de todos os números
+    multiplicacao = 1
+    for n in numeros:
+        multiplicacao *= n
+
+    # Maior e menor número
+    maior = max(numeros)
+    menor = min(numeros)
+
+    # Impressão dos resultados
+    print("\nSoma dos números:", soma)
+    print("Multiplicação dos números:", multiplicacao)
+    print("Maior número:", maior)
+    print("Menor número:", menor)
+else:
+    print("Nenhum número foi informado.")

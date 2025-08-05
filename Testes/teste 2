@@ -1,0 +1,2 @@
+print("Python", "é","legal", sep="-")
+      #saida:Python-é-Legal
